@@ -27,6 +27,20 @@ The local stub intentionally times out once per visit, then acknowledges its UUI
 
 For production, replace DemoEndpoint with a service that persists the complete visit and photo, deduplicates by UUID on the server and distinguishes permanent errors from temporary failures.
 
+## Screen Recording
+
+
+
+https://github.com/user-attachments/assets/c10ef0ed-e841-4180-b164-ba4c206c0af1
+
+
+
+
+
+
+
+
+
 ## Demo checklist
 
 On a device with Wi-Fi and cellular disabled, log a shop and attach a local photo. Relaunch offline. Restore connectivity, observe the simulated timeout and wait for automatic recovery. Repeat with Retry now. Record these steps after validation.
