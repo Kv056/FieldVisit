@@ -1,0 +1,35 @@
+// !$*UTF8*$!
+{
+archiveVersion = 1;
+classes = {};
+objectVersion = 77;
+objects = {
+000000000000000000000001 = {isa = PBXProject; buildConfigurationList = 00000000000000000000000A; compatibilityVersion = "Xcode 16.0"; developmentRegion = en; knownRegions = (en,Base,); mainGroup = 000000000000000000000002; productRefGroup = 000000000000000000000003; projectDirPath = ""; targets = (000000000000000000000004,000000000000000000000005,);};
+000000000000000000000002 = {isa = PBXGroup; children = (000000000000000000000006,000000000000000000000007,000000000000000000000003,); sourceTree = "<group>";};
+000000000000000000000003 = {isa = PBXGroup; children = (000000000000000000000008,000000000000000000000009,); name = Products; sourceTree = "<group>";};
+000000000000000000000004 = {isa = PBXNativeTarget; name = FieldVisit; productName = FieldVisit; buildConfigurationList = 00000000000000000000000B; buildPhases = (000000000000000000000014,000000000000000000000016,000000000000000000000018,); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (000000000000000000000006,); productReference = 000000000000000000000008; productType = "com.apple.product-type.application";};
+000000000000000000000006 = {isa = PBXFileSystemSynchronizedRootGroup; path = FieldVisit; sourceTree = "<group>";};
+000000000000000000000008 = {isa = PBXFileReference; explicitFileType = wrapper.application; path = FieldVisit.app; sourceTree = BUILT_PRODUCTS_DIR;};
+000000000000000000000014 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+000000000000000000000016 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+000000000000000000000018 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+000000000000000000000005 = {isa = PBXNativeTarget; name = FieldVisitTests; productName = FieldVisitTests; buildConfigurationList = 00000000000000000000000C; buildPhases = (000000000000000000000015,000000000000000000000017,000000000000000000000019,); buildRules = (); dependencies = (00000000000000000000001E,); fileSystemSynchronizedGroups = (000000000000000000000007,); productReference = 000000000000000000000009; productType = "com.apple.product-type.bundle.unit-test";};
+000000000000000000000007 = {isa = PBXFileSystemSynchronizedRootGroup; path = FieldVisitTests; sourceTree = "<group>";};
+000000000000000000000009 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = FieldVisitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR;};
+000000000000000000000015 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+000000000000000000000017 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+000000000000000000000019 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+00000000000000000000001E = {isa = PBXTargetDependency; target = 000000000000000000000004; targetProxy = 00000000000000000000001F;};
+00000000000000000000001F = {isa = PBXContainerItemProxy; containerPortal = 000000000000000000000001; proxyType = 1; remoteGlobalIDString = 000000000000000000000004; remoteInfo = FieldVisit;};
+00000000000000000000000A = {isa = XCConfigurationList; buildConfigurations = (000000000000000000000028,00000000000000000000002B,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+000000000000000000000028 = {isa = XCBuildConfiguration; name = Debug; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; TARGETED_DEVICE_FAMILY = 1; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES; ENABLE_TESTABILITY = YES; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; };};
+00000000000000000000002B = {isa = XCBuildConfiguration; name = Release; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; TARGETED_DEVICE_FAMILY = 1; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES;  };};
+00000000000000000000000B = {isa = XCConfigurationList; buildConfigurations = (000000000000000000000029,00000000000000000000002C,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+000000000000000000000029 = {isa = XCBuildConfiguration; name = Debug; buildSettings = { PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = com.example.FieldVisit; GENERATE_INFOPLIST_FILE = YES; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 1.0; INFOPLIST_KEY_NSCameraUsageDescription = "Take a photo of the shop front to attach to this visit."; INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Browse your photos in FieldVisit to choose a shop photo. Only the image you select is attached."; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; };};
+00000000000000000000002C = {isa = XCBuildConfiguration; name = Release; buildSettings = { PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = com.example.FieldVisit; GENERATE_INFOPLIST_FILE = YES; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 1.0; INFOPLIST_KEY_NSCameraUsageDescription = "Take a photo of the shop front to attach to this visit."; INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Browse your photos in FieldVisit to choose a shop photo. Only the image you select is attached."; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; };};
+00000000000000000000000C = {isa = XCConfigurationList; buildConfigurations = (00000000000000000000002A,00000000000000000000002D,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+00000000000000000000002A = {isa = XCBuildConfiguration; name = Debug; buildSettings = { PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = com.example.FieldVisitTests; GENERATE_INFOPLIST_FILE = YES; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 1.0; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FieldVisit.app/FieldVisit"; BUNDLE_LOADER = "$(TEST_HOST)"; };};
+00000000000000000000002D = {isa = XCBuildConfiguration; name = Release; buildSettings = { PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = com.example.FieldVisitTests; GENERATE_INFOPLIST_FILE = YES; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 1.0; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FieldVisit.app/FieldVisit"; BUNDLE_LOADER = "$(TEST_HOST)"; };};
+};
+rootObject = 000000000000000000000001;
+}
